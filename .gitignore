@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+.venv-1/
+.venv-3/
+
+
+# Build
+build/
+dist/
+
+# Temp
+temp/
+
+# VSCode
+.vscode/
+
+# PyInstaller
+*.spec
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.pytest_cache/
+.mypy_cache/
